@@ -152,3 +152,11 @@ public class KruskalAlgorithm {
         System.out.println("MST Weight: " + ans);
     }
 }
+/*
+Kruskal's Algorithm
+- Sort all edges by increasing weight.
+- Pick the smallest edge.
+- If it forms a cycle, skip it.
+- Otherwise, include it in MST.
+- Stop after selecting V-1 edges.
+*/    
