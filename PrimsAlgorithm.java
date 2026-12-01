@@ -100,3 +100,10 @@ public class PrimsAlgorithm {
         System.out.println("Minimum Spanning Tree Weight: " + result);
     }
 }
+/*
+Prim's Algorithm
+- Start from any vertex.
+- Select the minimum-weight edge connecting the visited vertices to an unvisited vertex.
+- Repeat until all vertices are visited.
+Greedy + Priority Queue
+*/
