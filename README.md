@@ -13,6 +13,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Math
 |  |
 | ------- |
@@ -26,4 +27,28 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
+## Union-Find
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+## Graph Theory
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
