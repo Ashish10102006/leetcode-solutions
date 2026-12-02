@@ -51,4 +51,12 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+## String
+|  |
+| ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 <!---LeetCode Topics End-->
