@@ -13,6 +13,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Math
 |  |
@@ -23,6 +24,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,4 +69,12 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0061-rotate-list) |
+## Depth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
