@@ -59,4 +59,12 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0061-rotate-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
