@@ -14,6 +14,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Math
 |  |
@@ -61,6 +62,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Linked List
 |  |
 | ------- |
@@ -77,4 +79,12 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
+## Binary Search
+|  |
+| ------- |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
+## Sorting
+|  |
+| ------- |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 <!---LeetCode Topics End-->
