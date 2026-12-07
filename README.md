@@ -58,11 +58,13 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Linked List
 |  |
 | ------- |
@@ -87,4 +89,8 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
