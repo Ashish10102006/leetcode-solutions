@@ -17,6 +17,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+| [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +33,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
+| [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -115,4 +117,8 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
