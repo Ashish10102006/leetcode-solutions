@@ -66,6 +66,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -81,6 +82,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0061-rotate-list](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0061-rotate-list) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
