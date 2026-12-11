@@ -12,3 +12,8 @@ class Solution {
         return false;
     }
 }
+/*
+- a tracks the subsequence matching without using the replacement.
+- b tracks the subsequence matching when using the one replacement.
+Math.max(a, b + 1) helps maintain the relationship between these two possibilities.
+*/
