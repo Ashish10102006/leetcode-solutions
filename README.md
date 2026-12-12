@@ -13,6 +13,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -23,6 +24,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -101,6 +103,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 ## Sorting
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
