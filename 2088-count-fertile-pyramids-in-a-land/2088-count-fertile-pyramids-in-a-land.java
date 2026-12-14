@@ -5,7 +5,7 @@ class Solution {
         int rows = grid.length;
         int cols = grid[0].length;
 
-        int result = 0;
+        int count = 0;
 
         for(int i = 1; i < rows; i++) {
 
@@ -18,12 +18,12 @@ class Solution {
                         Math.min(grid[i-1][j], grid[i-1][j+1])
                     ) + 1;
 
-                    result += grid[i][j] - 1;
+                    count += grid[i][j] - 1;
                 }
             }
         }
 
-        return result;
+        return count;
     }
 
     public int countPyramids(int[][] grid) {
