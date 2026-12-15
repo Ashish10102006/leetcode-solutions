@@ -40,3 +40,18 @@ class Solution {
         return result.toArray(new int[result.size()][]);
     }
 }
+/*
+[0, 0, 1, 1]
+Coordinates of the farmland group
+1  1  0
+1  1  0
+0  0  1
+
+
+The farmland rectangle covers:
+- Top-left: (0,0)
+- Top-right: (0,1)
+- Bottom-left: (1,0)
+- Bottom-right: (1,1)
+
+*/
