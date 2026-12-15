@@ -18,6 +18,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -33,6 +34,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
@@ -96,10 +98,12 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0257-binary-tree-paths](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0733-flood-fill) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Search
 |  |
 | ------- |
