@@ -1,3 +1,4 @@
+/*
 class Solution {
     public String longestWord(String[] words) {
 
@@ -40,3 +41,23 @@ class Solution {
         return ans;
     }
 }
+*/
+class Solution {
+    public String longestWord(String[] words) {
+        String[] a=words.clone();
+        Arrays.sort(a);
+
+        Set<String> built=new HashSet<>();
+        String ans="";
+        for(String word:a)
+        {
+            if(word.length()==1 || built.contains(word.substring(0,word.length()-1)))
+            {
+                built.add(word);
+                if(word.length()>ans.length()) ans=word;
+            }
+        }
+        return ans;
+    }
+}    
+
