@@ -72,6 +72,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 ## String
 |  |
 | ------- |
+| [0165-compare-version-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0165-compare-version-numbers) |
 | [0257-binary-tree-paths](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
@@ -96,6 +97,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0061-rotate-list) |
+| [0165-compare-version-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0165-compare-version-numbers) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3983-subsequence-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
