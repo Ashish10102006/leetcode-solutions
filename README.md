@@ -20,6 +20,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -43,6 +44,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
