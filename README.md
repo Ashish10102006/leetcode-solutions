@@ -29,6 +29,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
@@ -159,4 +160,8 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
