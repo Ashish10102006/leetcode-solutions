@@ -24,6 +24,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Math
 |  |
@@ -48,6 +49,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [2215-find-the-difference-of-two-arrays](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
@@ -126,6 +128,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -152,6 +155,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
