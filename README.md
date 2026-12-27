@@ -33,6 +33,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0319-bulb-switcher](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -85,6 +86,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -156,6 +158,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
