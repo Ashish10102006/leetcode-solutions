@@ -34,6 +34,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0048-rotate-image](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [2235-add-two-integers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Matrix
