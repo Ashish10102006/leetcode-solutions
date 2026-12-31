@@ -64,6 +64,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
