@@ -37,6 +37,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [2235-add-two-integers](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Ashish10102006/leetcode-solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Matrix
 |  |
 | ------- |
@@ -146,6 +147,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish10102006/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Ashish10102006/leetcode-solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Backtracking
 |  |
 | ------- |
