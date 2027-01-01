@@ -131,6 +131,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Sorting
 |  |
@@ -191,4 +192,8 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
