@@ -52,6 +52,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0036-valid-sudoku](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0142-linked-list-cycle-ii](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -89,6 +90,7 @@ To strengthen problem-solving skills and prepare for technical interviews throug
 | [0257-binary-tree-paths](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0516-longest-palindromic-subsequence](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0720-longest-word-in-dictionary](https://github.com/Ashish10102006/leetcode-solutions/tree/master/0720-longest-word-in-dictionary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashish10102006/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
